@@ -1,1 +1,1 @@
-<img src="http://r3dux.org/wp-content/uploads/2011/06/DesignPatternRelationships.png" width="800">
+<img src="http://r3dux.org/wp-content/uploads/2011/06/DesignPatternRelationships.png" width="700">
