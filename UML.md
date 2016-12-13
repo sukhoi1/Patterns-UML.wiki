@@ -10,4 +10,4 @@
 
 
 * Sequence diagram (behavior)
-<img src="http://www.gridgit.com/postpic/2015/09/enterprise-architect-sequence-diagram-example_224789.png">
+<img src="www.gridgit.com/postpic/2015/09/enterprise-architect-sequence-diagram-example_224789.png">
